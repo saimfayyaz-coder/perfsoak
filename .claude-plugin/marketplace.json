@@ -1,0 +1,11 @@
+{
+  "name": "perfsoak",
+  "owner": { "name": "saimfayyaz-coder" },
+  "plugins": [
+    {
+      "name": "perfsoak",
+      "source": "./plugin",
+      "description": "Claude writes Maestro flows for your Android app and runs long soak tests on a real phone: jank, memory leaks, crashes and ANRs per screen."
+    }
+  ]
+}

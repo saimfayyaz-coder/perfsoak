@@ -1,0 +1,5 @@
+{
+  "name": "perfsoak",
+  "version": "0.0.1",
+  "description": "Soak-test Android apps on a real phone. Claude prepares the flows and journeys; perfsoak runs them and reports per-screen jank, memory, crashes and ANRs."
+}

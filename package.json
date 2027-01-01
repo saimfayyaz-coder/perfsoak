@@ -1,0 +1,42 @@
+{
+  "name": "perfsoak",
+  "version": "0.0.1",
+  "description": "Soak-test Android apps on a real phone: Claude writes the flows, perfsoak runs them and reports jank, memory, crashes and ANRs per screen.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saimfayyaz-coder/perfsoak.git"
+  },
+  "homepage": "https://github.com/saimfayyaz-coder/perfsoak#readme",
+  "bugs": "https://github.com/saimfayyaz-coder/perfsoak/issues",
+  "type": "module",
+  "bin": {
+    "perfsoak": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "node src/cli.ts"
+  },
+  "keywords": [
+    "android",
+    "react-native",
+    "performance",
+    "soak-test",
+    "maestro",
+    "claude-code"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}
